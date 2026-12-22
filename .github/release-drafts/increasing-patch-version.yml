@@ -1,17 +1,21 @@
 _extends: .github:.github/release-drafts/increasing-patch-version.yml
 categories:
   - title: ':rocket: Features'
-    labels:
-      - 'enhancement'
+    when:
+      labels:
+        - 'enhancement'
   - title: ':bug: Bug Fixes'
-    labels:
-      - 'bug'
+    when:
+      labels:
+        - 'bug'
   - title: ':toolbox: Maintenance'
-    labels:
-      - 'maintenance'
+    when:
+      labels:
+        - 'maintenance'
   - title: ':dart: Dependencies'
-    labels:
-      - 'dependencies'
+    when:
+      labels:
+        - 'dependencies'
 
 header: |
   # :mega: Play SOAP $NEXT_PATCH_VERSION released!
